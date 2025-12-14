@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aura Creative Co. - Digital Storytelling Agency</title>
-    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">AURA</a>
@@ -28,22 +37,24 @@
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1 class="hero-title">
-                <span class="reveal">Bringing Your</span>
-                <span class="reveal">Brand's Aura</span>
-                <span class="reveal">to Life</span>
+                <span>Bringing Your</span>
+                <span>Brand's Aura</span>
+                <span>to Life</span>
             </h1>
-            <p class="hero-subtitle reveal">on Social Platforms</p>
-            <a href="contact.html" class="cta-button reveal">Start Your Journey</a>
+            <p class="hero-subtitle">on Social Platforms</p>
+            <a href="contact.html" class="cta-button">Start Your Journey</a>
         </div>
         <div class="scroll-indicator">
             <div class="mouse"></div>
         </div>
     </section>
 
-    <section class="intro">
+    <!-- Intro Section -->
+    <section class="intro-section">
         <div class="container">
             <div class="intro-content">
                 <h2 class="section-title">Authentic Stories, Real Impact</h2>
@@ -60,6 +71,63 @@
         </div>
     </section>
 
+    <!-- Animated Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Content Pieces</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span class="marquee-item">Content Creation</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Brand Strategy</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Social Media</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Influencer Marketing</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Email Campaigns</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Event Coverage</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Content Creation</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Brand Strategy</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Social Media</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Influencer Marketing</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Email Campaigns</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Event Coverage</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work -->
     <section class="featured-work">
         <div class="container">
             <h2 class="section-title">Featured Work</h2>
@@ -98,35 +166,97 @@
         </div>
     </section>
 
-    <section class="services-preview">
+    <!-- Floating Image Cards Section -->
+    <section class="floating-cards-section">
         <div class="container">
-            <div class="services-intro">
-                <h2 class="section-title">What We Do</h2>
-                <p class="section-description">Comprehensive creative solutions tailored to your brand's unique story</p>
-            </div>
-            <div class="services-list">
-                <div class="service-item">
-                    <div class="service-number">01</div>
-                    <h3>Content Creation</h3>
-                    <p>Stunning visuals that capture your brand's essence</p>
+            <h2 class="section-title">Creative Excellence</h2>
+            <div class="floating-cards-grid">
+                <div class="floating-card card-1">
+                    <div class="floating-card-image">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&h=400&fit=crop" alt="Creative Work 1">
+                    </div>
+                    <div class="floating-card-overlay">
+                        <h3>Visual Storytelling</h3>
+                    </div>
                 </div>
-                <div class="service-item">
-                    <div class="service-number">02</div>
-                    <h3>Social Media Management</h3>
-                    <p>Strategic presence across all platforms</p>
+                <div class="floating-card card-2">
+                    <div class="floating-card-image">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=500&h=400&fit=crop" alt="Creative Work 2">
+                    </div>
+                    <div class="floating-card-overlay">
+                        <h3>Brand Identity</h3>
+                    </div>
                 </div>
-                <div class="service-item">
-                    <div class="service-number">03</div>
-                    <h3>Brand Strategy</h3>
-                    <p>Build and elevate your unique identity</p>
+                <div class="floating-card card-3">
+                    <div class="floating-card-image">
+                        <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=500&h=400&fit=crop" alt="Creative Work 3">
+                    </div>
+                    <div class="floating-card-overlay">
+                        <h3>Digital Strategy</h3>
+                    </div>
                 </div>
-            </div>
-            <div class="text-center">
-                <a href="services.html" class="secondary-button">All Services</a>
             </div>
         </div>
     </section>
 
+    <!-- Services Preview -->
+    <section class="services-preview">
+        <div class="container">
+            <div class="services-header">
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Transforming brands through creative excellence</p>
+            </div>
+            
+            <div class="services-showcase">
+                <div class="service-card service-card-large">
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                            <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Content Creation</h3>
+                    <p>Stunning visuals and compelling narratives that bring your brand story to life across all platforms.</p>
+                    <a href="services.html" class="service-link">Learn More →</a>
+                </div>
+
+                <div class="service-card service-card-large">
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Strategic social presence that engages your audience and builds lasting community connections.</p>
+                    <a href="services.html" class="service-link">Learn More →</a>
+                </div>
+
+                <div class="service-card service-card-large">
+                    <div class="service-card-bg"></div>
+                    <div class="service-icon-wrapper">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Brand Strategy</h3>
+                    <p>Comprehensive brand development that defines your unique identity and market position.</p>
+                    <a href="services.html" class="service-link">Learn More →</a>
+                </div>
+            </div>
+
+            <div class="services-footer">
+                <p>And so much more...</p>
+                <a href="services.html" class="explore-services-btn">Explore All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
@@ -137,6 +267,7 @@
         </div>
     </section>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -169,6 +300,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
 </body>
 </html>

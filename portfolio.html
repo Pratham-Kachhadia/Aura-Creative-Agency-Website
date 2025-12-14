@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Aura Creative Co.</title>
-    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
+    <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">AURA</a>
@@ -28,6 +37,7 @@
         </div>
     </nav>
 
+    <!-- Page Header -->
     <section class="page-header">
         <div class="container">
             <h1 class="page-title">Our Work</h1>
@@ -35,6 +45,7 @@
         </div>
     </section>
 
+    <!-- Portfolio Grid -->
     <section class="portfolio-grid-section">
         <div class="container">
             <div class="filter-buttons">
@@ -45,10 +56,9 @@
             </div>
 
             <div class="portfolio-grid">
-                <!-- Row 1 -->
                 <div class="portfolio-item" data-category="content">
                     <div class="portfolio-image">
-                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&h=800&fit=crop" alt="Business Team Collaboration">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&h=800&fit=crop" alt="Business Team">
                     </div>
                     <div class="portfolio-overlay">
                         <h3>Brand Strategy Workshop</h3>
@@ -58,7 +68,7 @@
 
                 <div class="portfolio-item" data-category="social">
                     <div class="portfolio-image">
-                        <img src="https://images.unsplash.com/photo-1611926653670-1e4ea5a92b5e?w=1200&h=800&fit=crop" alt="Social Media Content">
+                        <img src="https://images.unsplash.com/photo-1611926653670-1e4ea5a92b5e?w=1200&h=800&fit=crop" alt="Social Media">
                     </div>
                     <div class="portfolio-overlay">
                         <h3>Social Campaign Launch</h3>
@@ -68,7 +78,7 @@
 
                 <div class="portfolio-item" data-category="branding">
                     <div class="portfolio-image">
-                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&h=800&fit=crop" alt="Brand Identity Design">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&h=800&fit=crop" alt="Brand Identity">
                     </div>
                     <div class="portfolio-overlay">
                         <h3>Brand Identity Refresh</h3>
@@ -76,7 +86,6 @@
                     </div>
                 </div>
 
-                <!-- Row 2 -->
                 <div class="portfolio-item" data-category="content">
                     <div class="portfolio-image">
                         <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=800&fit=crop" alt="Team Meeting">
@@ -108,7 +117,6 @@
                     </div>
                 </div>
 
-                <!-- Row 3 -->
                 <div class="portfolio-item" data-category="branding">
                     <div class="portfolio-image">
                         <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=1200&h=800&fit=crop" alt="Product Photography">
@@ -131,7 +139,7 @@
 
                 <div class="portfolio-item portfolio-video" data-category="social">
                     <div class="portfolio-image">
-                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&h=800&fit=crop" alt="Social Media Management">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&h=800&fit=crop" alt="Social Media">
                         <div class="video-play-icon">▶</div>
                     </div>
                     <div class="portfolio-overlay">
@@ -140,7 +148,6 @@
                     </div>
                 </div>
 
-                <!-- Row 4 -->
                 <div class="portfolio-item" data-category="branding">
                     <div class="portfolio-image">
                         <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&h=800&fit=crop" alt="Brand Packaging">
@@ -174,6 +181,7 @@
         </div>
     </section>
 
+    <!-- CTA Section -->
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
@@ -184,6 +192,7 @@
         </div>
     </section>
 
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -216,6 +225,8 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/portfolio.js"></script>
 </body>
 </html>
